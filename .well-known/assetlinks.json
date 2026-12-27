@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.fixtrail.fixtrail",
+      "sha256_cert_fingerprints": [
+        "99:C2:9F:0B:83:4D:01:0C:6C:B3:D0:37:2D:D2:9F:AC:DA:99:A4:CE:35:5D:B1:CD:55:A6:61:0F:8F:ED:71:32"
+      ]
+    }
+  }
+]
